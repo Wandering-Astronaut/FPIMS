@@ -76,13 +76,3 @@ fpims/
     └── fpims.sql
 ```
 
-## Team
-
-| Name | GitHub |
-|------|--------|
-| John Gabriel M. Milka | — |
-| Joshua Adrian M. Mortel | — |
-| Edwin T. Padiernos III | — |
-| Jared Nathan S. Palma | — |
-
-> BSCS 2-A, Group 3 — Columban College, Inc. | App Dev & Emerging Technologies (CSM223N)
